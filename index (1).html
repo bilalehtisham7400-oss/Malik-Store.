@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malik Store | Grocery Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1><span class="logo-mark">🛒</span> MALIK STORE</h1>
+        <p>Your Trusted Grocery Store</p>
+        <p>Multan, Pakistan</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#cart">Shopping Cart</a>
+        <a href="#team">Our Team</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <span class="hero-badge">🛍️ Your neighbourhood grocery store</span>
+                <h2>Fresh Choices.<br><span>Everyday Value.</span></h2>
+                <p class="hero-description">Welcome to Malik Store — discover everyday grocery essentials, snacks, drinks and home needs at affordable prices.</p>
+                <div class="hero-actions">
+                    <a class="hero-primary" href="#products">Explore Products <span>→</span></a>
+                    <a class="hero-secondary" href="#contact">Contact Us</a>
+                </div>
+                <div class="hero-points">
+                    <span>✓ Everyday essentials</span>
+                    <span>✓ Easy online browsing</span>
+                    <span>✓ WhatsApp ordering</span>
+                </div>
+            </div>
+            <div class="hero-art" aria-label="Grocery shopping illustration">
+                <div class="hero-circle"></div>
+                <div class="hero-grocery">🛒</div>
+                <div class="floating-item item-one">🥑</div>
+                <div class="floating-item item-two">🍎</div>
+                <div class="floating-item item-three">🥛</div>
+                <div class="hero-note"><strong>40+</strong><span>Products to explore</span></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="welcome-strip">
+        <span>📍 Proudly serving Multan, Pakistan</span>
+        <span>Fresh finds for your everyday needs</span>
+    </div>
+
+    <div class="container" id="products">
+        <h2>Our Grocery Products</h2>
+        <br>
+
+        <div class="controls">
+            <input type="text" id="search" placeholder="Search products..." oninput="showProducts()">
+
+            <select id="category" onchange="showProducts()">
+                <option value="All">All Categories</option>
+                <option value="Food">Food</option>
+                <option value="Drinks">Drinks</option>
+                <option value="Household">Household</option>
+                <option value="Personal Care">Personal Care</option>
+            </select>
+        </div>
+
+        <p class="product-count" id="productCount">Showing 40 products</p>
+        <div class="products" id="productList"></div>
+
+        <section class="cart" id="cart">
+            <h2>🛒 Shopping Cart</h2>
+            <div id="cartItems">
+                Your cart is empty.
+            </div>
+
+            <p class="total" id="subtotal">Subtotal: Rs. 0</p>
+            <p id="discount">Discount: Rs. 0</p>
+            <p class="total" id="grandTotal">Total: Rs. 0</p>
+
+            <br>
+            <button onclick="checkout()">Order on WhatsApp</button>
+            <button onclick="clearCart()" style="background:#b52b2b">Clear Cart</button>
+        </section>
+    </div>
+
+    <section class="team" id="team">
+        <h2>Our Project Team</h2>
+        <p><b>Muhammad Awais</b> — 2610454</p>
+        <p><b>Muhammad Bilal Ehtisham</b> — 2610556</p>
+        <p><b>Saqib Iqbal</b> — 2610559</p>
+        <p>BS Data Science | Air University Multan Campus</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <h2>Contact Malik Store</h2>
+        <p class="contact-intro">Have a question or need help with your order? Contact us using the details below.</p>
+
+        <div class="contact-grid">
+            <div class="contact-card">
+                <div class="contact-icon">👤</div>
+                <h3>Contact Person</h3>
+                <p>Muhammad Awais</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📞</div>
+                <h3>Phone Number</h3>
+                <p><a href="tel:+923237375746">0323 7375746</a></p>
+                <a class="contact-action" href="tel:+923237375746">Call Now</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">✉️</div>
+                <h3>Email Address</h3>
+                <p><a href="mailto:mawais6339@gmail.com">mawais6339@gmail.com</a></p>
+                <a class="contact-action" href="mailto:mawais6339@gmail.com">Send Email</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📍</div>
+                <h3>Store Address</h3>
+                <p>Chak 5 Faiz, near Air University Multan Campus, Multan, Pakistan</p>
+                <a class="contact-action" href="https://google.com" target="_blank" rel="noopener noreferrer">View on Map</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">💬</div>
+                <h3>WhatsApp</h3>
+                <p>Message us directly for orders and questions.</p>
+                <a class="contact-action" href="https://wa.me" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h3>Malik Store</h3>
+        <p>Quality, Trust & Customer Satisfaction</p>
+        <p>Contact: 0323 7375746 | mawais6339@gmail.com</p>
+        <p>© 2026 Malik Store. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
